@@ -2,19 +2,19 @@
 
 ### A passionate Javascript and Rust developer
 
-- 🔭 I'm currently working on **a Autonomous Drone Project **
+- 🔭 I'm currently working on **a Autonomous Drone Project**
 
-- 🌱 I'm currently learning **Rust and ROS2 **
+- 🌱 I'm currently learning **Rust and ROS2**
 
 - 👯 I'm looking to collaborate on **open source projects and hardware integrated projects**
 
-- 🤝 I'm looking for help with **electronics and designers **
+- 🤝 I'm looking for help with **electronics and designers**
 
-- 💬 Ask me about **MERN stack, AI model fine tuning, hardware integration, **
+- 💬 Ask me about **MERN stack, AI model fine tuning, hardware integration,**
 
 - 📫 How to reach me **tanmayhere33@gmail.com**
 
-- ⚡ Fun fact **Mindset is Everything **
+- ⚡ Fun fact **Mindset is Everything**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
